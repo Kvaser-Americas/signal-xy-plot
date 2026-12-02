@@ -65,43 +65,12 @@ Keep the downloaded file in its original `.tgz` format. If the download button i
 6. Optionally select a **Color signal** and choose its range mode. Use the legend to interpret the color scale.
 7. Use **Clear trace** to start a fresh observation and **Hide settings** to give the plot more room.
 
-## Understanding the plot
-
-This is a signal-versus-signal plot: the horizontal axis is the selected X signal, not time. The trace can help you inspect patterns between two decoded values, while the highlighted newest point identifies the most recent displayed position.
-
-Automatic ranges fit the points currently retained in the trace, so the displayed limits can change as new points arrive and older points leave the history. DBC ranges provide limits based on the signal definitions, with an inferred-range fallback when needed.
-
-The optional color signal adds a third value to the display. Its gradient represents that value within the selected color range; red does not itself indicate an alarm. Without a color signal, the example screenshot shows a single-color trace.
-
-The history limit is a number of points, not a fixed duration. Do not assume that separate CAN signals update simultaneously or that a visible relationship establishes causation; validate the decoding and timing for your application.
-
-## Troubleshooting and limitations
-
-**No signals available:** Confirm the required DBCs are loaded and their database nodes are connected to the correct CAN sources.
-
-**No trace or no new points:** Confirm X and Y are selected, the measurement is running, and matching traffic is arriving. A retained trace alone does not confirm live data.
-
-**Axes are difficult to read:** Try **Auto range** independently for X and Y, or check the DBC limits. Clear the trace if old operating conditions are stretching an automatic range.
-
-**No color variation:** Confirm a color signal is selected and receiving data, then check its range and legend. A narrow value span within a broad DBC range can produce similar colors.
-
-This is example software for self-service use. Results depend on DBC decoding, incoming traffic, signal update timing, selected ranges, and retained history. Validate your setup and conclusions for your application.
-
 ## Version 1.1.1
 
 Adds a persistent **Hide settings / Show settings** control to collapse the configuration panel and give the plot more workspace.
 
 Version 1.1.0 added optional third-signal trace coloring with DBC or automatic color ranges, a live legend, and latest-value display. Version 1.0.0 introduced independent X/Y selection and ranges.
 
-## Feedback and product support
-
-Where enabled, use this repository’s **Issues** tab to report problems or suggest improvements. Include your CanKing version, extension version, signal/range settings, and steps to reproduce the problem. A response or fix is not guaranteed. Do not include confidential databases, traffic, or customer data in public reports.
-
-For general Kvaser product information, downloads, and support resources, visit [kvaser.com](https://kvaser.com). This does not imply support for this example extension.
-
-## Distribution and licensing
-
-This repository distributes a built CanKing extension package. The supplied package is marked `UNLICENSED` and does not include an open-source license or the original development source project. Public download availability does not itself grant an open-source license. No additional license permissions are granted by this README.
 
 ---
 
